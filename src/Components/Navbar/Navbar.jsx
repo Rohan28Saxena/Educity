@@ -3,7 +3,7 @@ import './Navbar.css'
 import logo from '../../assets/logo.svg'
 import { Link } from 'react-scroll';
 import { IoMdMenu } from "react-icons/io";
-import MenuIcon from '@mui/icons-material/Menu';
+
 
 
 const Navbar = () => {
